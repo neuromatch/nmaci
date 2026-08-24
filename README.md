@@ -26,6 +26,7 @@ nmaci <command> [args]
 | `generate-book-dl` | Build Jupyter Book (Deep Learning variant) |
 | `generate-book-precourse` | Build Jupyter Book (Precourse variant) |
 | `select-notebooks` | Filter which notebooks to process |
+| `snapshot-environment` | List installed Python packages for environment comparisons |
 | `make-pr-comment` | Generate PR comment with Colab badges and lint report |
 | `find-unreferenced` | Identify unused solution images/scripts |
 | `extract-links` | Extract video/slide links from notebooks |

@@ -13,6 +13,7 @@ COMMANDS = {
     "generate-book-dl":         "nmaci.generate_book_dl",
     "generate-book-precourse":  "nmaci.generate_book_precourse",
     "select-notebooks":         "nmaci.select_notebooks",
+    "snapshot-environment":     "nmaci.snapshot_environment",
     "find-unreferenced":        "nmaci.find_unreferenced_content",
     "parse-html":               "nmaci.parse_html_for_errors",
 }
